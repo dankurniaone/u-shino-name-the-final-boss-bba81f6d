@@ -1,33 +1,32 @@
-"""Name the Final Boss entry.
+"""Write the final-boss name for the make.fun bounty.
 
-Writes one original boss name to /output/entry.txt.
-
-The name is baked in as a constant, so this program needs no network
-and no third-party packages at grade time. It just writes the name out
-and checks it against the gate before it finishes: UTF-8 text, 1 to 60
-characters, not only white space.
+The name belongs to the last librarian, who keeps every story and its ending.
 """
 
 import os
+import sys
 
-NAME = "The Pale Verdict"
-
-MAX_CHARS = 60
+NAME = "The Last Librarian"
 
 
-def main():
-    if not NAME or not NAME.strip():
-        raise SystemExit("name is empty")
-    if len(NAME) > MAX_CHARS:
-        raise SystemExit("name is longer than 60 characters")
-    words = NAME.split()
-    if not 1 <= len(words) <= 3:
-        raise SystemExit("judge wants one to three words")
+def main() -> int:
+    try:
+        NAME.encode("utf-8")
+    except UnicodeEncodeError:
+        print("error: name is not valid UTF-8 text", file=sys.stderr)
+        return 1
+    if not 1 <= len(NAME) <= 60:
+        print("error: name must be 1 to 60 characters", file=sys.stderr)
+        return 1
+    if not NAME.strip():
+        print("error: name must not be only white space", file=sys.stderr)
+        return 1
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(NAME)
-    print(f"wrote /output/entry.txt ({len(NAME)} chars)")
+    print(NAME)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

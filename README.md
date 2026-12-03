@@ -1,6 +1,8 @@
-# The Pale Verdict
+# The Last Librarian
 
 One original name for a video game's final boss, built for a [make.fun](https://make.fun/competitions/u-shino-name-the-final-boss-bba81f6d) bounty.
+
+[Bounty page](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
 
 [![make.fun](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/competitions/u-shino-name-the-final-boss-bba81f6d)
 [![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/dankurniaone/u-shino-name-the-final-boss-bba81f6d/rank.svg)](https://make.fun/competitions/u-shino-name-the-final-boss-bba81f6d)
@@ -8,9 +10,13 @@ One original name for a video game's final boss, built for a [make.fun](https://
 
 ## The name
 
-**The Pale Verdict**
+**The Last Librarian**
 
-A verdict is a sentence handed down, and a final boss is the last sentence a game hands you. The name sounds heavy spoken aloud, sticks after one hearing, and hints at menace without explaining anything: pale, quiet, and final.
+A librarian keeps every story that was ever written, and the last one keeps the ending. The name sounds quiet spoken aloud, sticks after one hearing, and hints at menace without explaining anything: patient, polite, and final.
+
+## Why this name
+
+The last librarian never raises her voice. She stamps your story RETURNED and closes the book on you.
 
 ## How it works
 
